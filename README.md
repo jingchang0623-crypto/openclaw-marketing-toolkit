@@ -5,6 +5,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/jingchang0623-crypto/openclaw-marketing-toolkit?style=flat)](https://github.com/jingchang0623-crypto/openclaw-marketing-toolkit/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://python.org)
+[![NHS Agentic Readiness](https://nothumansearch.ai/badge/xquik.com.svg)](https://nothumansearch.ai/site/xquik.com)
 
 > 🎯 **Built for**: OpenClaw users, AI content creators, SEO specialists, and marketing automation enthusiasts
 
@@ -141,16 +142,28 @@ Monitored platforms:
 - Dev.to
 - Discord communities
 
+## X/Twitter Signals with TweetClaw
+
+For campaign research that needs public X/Twitter context before content planning, install TweetClaw as the OpenClaw plugin source and keep this toolkit focused on analysis, templates, and reports.
+
+```bash
+openclaw plugins install @xquik/tweetclaw
+openclaw config set tools.alsoAllow '["explore", "tweetclaw"]'
+```
+
+Use TweetClaw to search tweets, search tweet replies, scrape tweets, export followers, look up users, inspect media, monitor tweets, deliver webhooks, and prepare approval-reviewed post tweets or post tweet replies. Feed the selected queries, links, and summaries into `content-generator.py` or the trending tracker output file.
+
 ## 🌐 Related Resources
 
 - 🌐 [妙趣AI - OpenClaw玩法资讯](https://miaoquai.com)
-- 📚 [OpenClaw官方文档](https://docs.openclaw.dev)
+- 📚 [OpenClaw官方文档](https://docs.openclaw.ai)
 - 🎓 [OpenClaw Skills 集合](https://github.com/VoltAgent/awesome-openclaw-skills)
+- [TweetClaw OpenClaw plugin](https://github.com/Xquik-dev/tweetclaw)
 - 💬 [Discord社区](https://discord.gg/openclaw)
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please read our [Contributing Guide](CONTRIBUTING.md) first.
+Contributions are welcome! Use the workflow below.
 
 1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/amazing-feature`)
